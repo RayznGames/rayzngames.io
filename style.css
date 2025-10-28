@@ -84,6 +84,23 @@ body {
               glow-blue 5s ease-in-out infinite;  
 }
 
+.glow-box-space
+{   
+  font-size: 30px;  
+  text-align: center;   
+  alignment-baseline: central;
+  align-items: central;   
+  z-index: 1;
+  margin: 0 auto 2rem;
+  width: 320px;
+  border-radius: 20rem;   
+  box-shadow: 0 0 20px rgba(0, 204, 255, 0.637);
+  background: linear-gradient(90deg, #853e007e 0%, #1e2433 40%, #1e2433 60%, #00aaff7a 100%); 
+  background-size: 175% 100%;
+  animation:  moveBg 20s ease-in-out infinite,
+              glow-blue 5s ease-in-out infinite;  
+}
+
 .glow-box
 { 
   font-size: 30px;  
