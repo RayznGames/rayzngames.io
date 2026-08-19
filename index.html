@@ -11,20 +11,16 @@
 
 <body>
     <header>
-
     <div class="vid-card">
       <video autoplay muted loop playsinline>
         <source src="assets/videos/Banner_LR.mp4" type="video/mp4" />
       </video>   
-    </div>   
-
-    <h1 class="glow-box-banner">RayznGames</h1>     
-
+    </div>  
+    <h1 class="glow-box-banner">RayznGames</h1>
     <nav class="bar">
       <img src="assets/RayznGamesLogo.png" alt="RayznGames Logo" class="logo" />
       <h2 class="subtitle">Interactive Systems • Game Development • Technical Art</h2>
-    </nav>    
-    
+    </nav>        
     <nav class = "bar">
       <a href="#home" class="btn-nav">Home</a>
       <a href="pages/Assets.html"class="btn-nav">Assets </a>
@@ -33,32 +29,51 @@
     </nav>
   </header>
 
+
   <main>
     <section id="home">
+    <div class="project-box">
       <h2 class="nicer">Welcome</h2>
       <p class="text">
         I'm <strong>Ray</strong> — an indie developer and 3D generalist focused on
         creating technical and interactive systems for games 
         Explore my work, professional tools, videogames, visual experiences and experimental packages below.
       </p>
+    </div>
     </section>
 
-    <section id="projects">
-      <h2 class="nicer">Do you need Something?</h2>
-      <div class="project-grid">
+    <header id="hero">
+      <div class="hero-content">
+          <div class="vid-card2">
+              <video autoplay muted loop playsinline>
+                <source src="assets/videos/DayNight30_Web.mp4" type="video/mp4" />
+              </video>   
+          </div>   
+          <div class="container">
+          <h1>DynaWet: Real-Time Environmental Dynamics.</h1>
+          <h3 class="subtitle">Ready for the dynamics?</p>
+          <a href="projects/Dyna-Wet-Page.html" class="btnc"> Check It Out </a>
+          <div class="offer-label">50% off</div> 
+          </div>
+      </div>
+  </header>
 
-        <div class="project-card">
-          <img src="assets/screenshots/DynaWet_1.jpg" alt="Dyna-Wet Screenshot" />
-          <h3>Dyna-Wet | Dyanmic Realtime Weather and Wet FX System</h3>
+    <section id="projects">
+    <div class="project-box">
+      <h2 class="nicer">Do you need Something?</h2>
+      <div class="project-grid">        
+        <div class="asset-card">
+          <img src="assets/screenshots/DynaWet_Cycle_Natura.png" alt="Dyna-Wet Screenshot" />
+          <h3>Dyna-Wet</h3>
           <p>
             Dynamic Time & Weather System for Unity URP with real-time wetness,
             puddles, Skybox, and shader-based rain FX.
-          </p>
-          <a href="https://github.com/RayznGames/Dyna-Wet" class="btn">View on GitHub</a>
+          </p>          
+          <a href="projects/Template_PageDisplay.html" class="btn">Download</a>
         </div>        
         <!-- Next projects -->
-          <div class="project-card">
-          <img src="assets/screenshots/NoiseGen_2000_Thumb.png" alt="Noise Generator 2000 Screenshot" />
+        <div class="asset-card">
+          <img src="assets/screenshots/NoiseGen_2000_Thumb.png" alt="Noi`se Generator 2000 Screenshot" />
           <h3>Noise Generator 2000</h3>
           <p>
             A portable noise to texture generation tool, generate noise textures using 
@@ -67,7 +82,7 @@
           <a href="https://rayzngames.itch.io/noise-generator-2000" class="btn">View on Itch</a>
         </div>
         <!-- Next projects -->
-         <div class="project-card">
+        <div class="asset-card">
           <img src="assets/screenshots/EasyBikes_2.0Cover2.png" alt="Easy Bike System Screenshot" />
           <h3>Easy Bike System</h3>
           <p>
@@ -75,13 +90,13 @@
             for Unity made easy all using Unity's built-in components.
           </p>
           <nav class = "bar">
-          <a href="https://github.com/RayznGames/BicycleSystem" class="btn">View on GitHub</a>
-          <a href="https://assetstore.unity.com/packages/slug/316532" class="btn">View on Unity</a>
-          <a href="https://rayzngames.itch.io/unity-bicycle-system" class="btn">View on Itch</a>
+            <a href="https://github.com/RayznGames/BicycleSystem" class="btn">Git</a>
+            <a href="https://assetstore.unity.com/packages/slug/316532" class="btn"> Unity</a>
+            <a href="https://rayzngames.itch.io/unity-bicycle-system" class="btn">Itch</a>
           </nav>          
         </div>
         <!-- Next projects -->
-         <div class="project-card">
+        <div class="asset-card">
           <img src="assets/screenshots/CityMix_1_Thmb.jpg" alt="City Mix Assets Screenshot" />
           <h3>CityMix - Asset Pack</h3>
           <p>
@@ -91,7 +106,7 @@
           <a href="https://rayzngames.itch.io/general-assets-citymix-1" class="btn">View on Itch</a>
         </div>
         <!-- Next projects -->
-        <div class="project-card">
+        <div class="asset-card">
           <img src="assets/screenshots/FLocking.jpg" alt="Flocking Boids Screenshot" />
           <h3>Flocking Boids</h3>
           <p>
@@ -101,64 +116,67 @@
           <a href="https://github.com/RayznGames/Flocking-Entity-System" class="btn">View on GitHub</a>
         </div>
         <!-- Next projects -->
-        <div class="project-card">
+        <div class="asset-card">
           <img src="assets/screenshots/MayBuildingConstructor.jpg" alt="Maya building Screenshot" />
           <h3>MayA 2024 Building Constructor</h3>
           <p>
-          A Maya script that allows for seamless building creation, decoration and export, using predefined parameters and modifiers
-           worked for Maya 2018, that I modified to work with newer versions of Maya 2024+   
+            A Maya script that allows for seamless building creation, decoration and export, using predefined parameters and modifiers
+            worked for Maya 2018, that I modified to work with newer versions of Maya 2024+   
           </p>
-            <a href="https://github.com/RayznGames/Building_Constructor_2025" class="btn">View on GitHub</a>
+          <a href="https://github.com/RayznGames/Building_Constructor_2025" class="btn">View on GitHub</a>
         </div>
         <!-- Next projects -->
       </div>
-    </section>
-
-    <section id="about">
-      <h2 class="nicer">What is RayznGames </h2>
-      <p class="text">
-        RayznGames is an independent developer with professional experience in the design and creation of interactive 
-        experiences. Focusing on a valuable and fun player experience. as well as Innovation,  and advanced, high quality 
-        systems.   
-      </p>      
-      <p class="text">
-        The goal is to bring back to the table creative and interesting game design that focuses on creating a valuable 
-        and fun player experience., as well as providing innovation and information with accessible, high-quality systems 
-        and assets. That leverages performance and quality.        
-      </p>
-      <p class="text">
-        We as well aim to provide Simple and robust game solutions to help developers start and complete their Dream games. 
-        Allowing them to focus on their craft and skill, while allowing our robust and easy to use systems and assets to take 
-        the technical details and quality to the next stage.
-      </p>
-      <p class="text">           
-        Here at RayznGames, we believe that providing a high value to our games and systems while mastering the art 
-        of making things with love and passion is the path to follow forward. 
-      </p>
+    </div>
       
-      <p class="text">           
-        I want to focus on what matters. Life is about <strong>moments</strong>, and <strong>experiences</strong>..  Let's make them last forever in our 
-        memories.       
-      </p>
+    </section>
+    
+    <section id="about">
+      <div class="project-box">
+        <h2 class="nicer">What is RayznGames </h2>
+        <p class="text">
+          RayznGames is an independent developer with professional experience in the design and creation of interactive 
+          experiences. Focusing on a valuable and fun player experience. as well as Innovation,  and advanced, high quality 
+          systems.   
+        </p>      
+        <p class="text">
+          The goal is to bring back to the table creative and interesting game design that focuses on creating a valuable 
+          and fun player experience., as well as providing innovation and information with accessible, high-quality systems 
+          and assets. That leverages performance and quality.        
+        </p>
+        <p class="text">
+          We as well aim to provide Simple and robust game solutions to help developers start and complete their Dream games. 
+          Allowing them to focus on their craft and skill, while allowing our robust and easy to use systems and assets to take 
+          the technical details and quality to the next stage.
+        </p>
+        <p class="text">           
+          Here at RayznGames, we believe that providing a high value to our games and systems while mastering the art 
+          of making things with love and passion is the path to follow forward. 
+        </p>
+        
+        <p class="text">           
+          I want to focus on what matters. Life is about <strong>moments</strong>, and <strong>experiences</strong>..  Let's make them last forever in our 
+          memories.       
+        </p>
 
-      <div class="glow-box-space">        
-        Join the journey!      
+        <div class="glow-box-space">        
+          Join the journey!      
+        </div>
       </div>
     </section>
 
 
     <section id="contact">
-
-      <h2 class="nicer">Contact</h2>
-      <p class="subtitle">Reach out or follow my work: </p>
-      <p class="highlight">rayzngames.dev.contact@gmail.com </p>
-
-      <nav class="bar">
-        <a href="https://youtube.com/@RayznGames" class="btnb" >YouTube</a> 
-        <a href="https://github.com/RayznGames" class="btnb">GitHub</a>         
-        <a href="https://rayzngames.itch.io" class="btnb">Itch.io</a> 
-      </nav>   
-
+      <div class="project-box">
+        <h2 class="nicer">Contact</h2>  
+        <h3 class="subtitle">Reach out or follow my work: </h3>
+        <p class="highlight">rayzngames.dev.contact@gmail.com </p>        
+        <nav class="bar">
+          <a href="https://youtube.com/@RayznGames" class="btn-yt" >YouTube</a> 
+          <a href="https://github.com/RayznGames" class="btn">GitHub</a>         
+          <a href="https://rayzngames.itch.io" class="btn-itch">Itch.io</a> 
+        </nav>           
+      </div>
     </section>
   </main>
 

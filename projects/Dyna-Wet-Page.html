@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RayznGames | Assets Projects & Systems</title>
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="icon" href="../assets/RayznGamesLogo.png" />
+</head>
+
+<body>
+  
+  <header>
+     <!-- <h1 class="glow-box-banner">RayznGames</h1>  --> 
+    <nav class = "bar">
+      <a href="../index.html" class="btn-nav">Home</a>
+      <a href="../pages/Assets.html"class="btn-nav">Assets </a>
+      <!--<a href="#contact"class="btn-nav">Games </a> -->
+      <a href="#about" class="btn-nav"> About</a>     
+    </nav>
+  </header>
+    <!-- =============================================== -->
+  <!-- SECTION 1: HERO (The Hook) -->
+  <!-- =============================================== -->
+  <header id="hero">
+      <div class="hero-content">
+          <div class="vid-card2">
+              <video autoplay muted loop playsinline>
+                <source src="../assets/videos/DayNight30_Web.mp4" type="video/mp4" />
+              </video>   
+          </div>   
+          <div class="container">
+          <h1>DynaWet: Real-Time Environmental Dynamics.</h1>
+          <p>The ultimate solution for procedural skyboxes and dynamic, photorealistic weather effects built seamlessly into Unity.</p>
+          <a href="#cta" class="btnc">Start Your Dynamic World</a>
+          </div>
+      </div>
+  </header>
+
+  <main> 
+
+    <section id="projects">
+      <!--<h1 class="nicer"> Download Page</h1>-->
+      <!-- DynaWet_Picture--> 
+      <div class="project-box">
+          <h1 class="glow-box-space">What is Dyna Wet?</h1>   
+          <p class="text-dec">
+            Dyna Wet Is a fully dynamic real time Weather Environment and Time system for Unity 6. Universal Render Pipeline (URP)  
+            Available trough the Unity Asset Store:             
+            <img src="../assets/screenshots/DynaWet_Cycle_Natura.png" alt="Dyna Wet Natura image" />
+          </p>        
+          
+          <h2>Core Features & Dynamic Realism </h2>
+          <h1 class="nicer"></h1>
+          <p class="text-dec">
+            DynaWet moves beyond static environments by introducing dynamic, real-time weather effects that react to the passage of time.</li> 
+          </p>
+          <ul class="custom-list">
+            <li> <strong class="glow-box-banner-b"> Dynamic 24H Clock:</strong> Built-in system with scalable time control, allowing for precise and controllable time progression within the game environment.</li> 
+            <li> <strong class="glow-box-banner-b"> Procedural Skybox:</strong> Offers a completely customizable sky-box solution with seamless transitions for clouds, horizon, and the full day-to-night cycle.</li> 
+            <li> <strong class="glow-box-banner-b"> Real-Time Weather Effects:</strong> Generates dynamic visual effects like rain, droplets, ripples, and puddles that change based on the current weather state.</li> 
+            <li> <strong class="glow-box-banner-b"> Lighting:</strong> The system mathematically calculates the rotation of the Directional Light (Sun/Moon) in real-time based on time and skybox parameters.</li> 
+            <li> <strong class="glow-box-banner-b"> Seamless Transitions:</strong> Features a handler that automatically manages transitions for materials and the sky-box when weather presets are changed, 
+              allowing artists to control transition times.</li>        
+          </ul>
+          
+          <h2>Visual Customization: Sculpting Your World </h2>
+          <h1 class="nicer"></h1>
+          <p class="text-dec">
+            DynaWet offers extensive levers for artistic control, allowing users to fully define the mood and style of their environment.          </p>
+          <h3> Skybox & Atmosphere Control</h3>
+          <ul class="custom-list">
+            <li> <strong class="highlight"> Sun & Moon Customization:</strong> Define the size, color (Day/Night), and phase of the moon, allowing users to sample custom planet or moon textures.</li> 
+            <li> <strong class="highlight"> Atmospheric Tinting: </strong> Control how the atmosphere scatters light near the horizon using parameters like HorizonColor and HorizonAmmount.</li> 
+            <li> <strong class="highlight"> Cloud System </strong> Full control over cloud appearance:</li> 
+            <ul class="custom-list">
+              <li>Define texture and normal maps for custom clouds.</li> 
+              <li>Control Clouds Amount, Cover, Height, Far Tiling, and Cutoff.</li> 
+              <li>Adjust Brightness and Normal Strength to control the intensity of shadows within the clouds.</li> 
+            </ul>      
+          </ul> 
+          <h3> Wet Material Effects (WET Materials)</h3>
+          <ul class="custom-list">
+            <li> <strong class="highlight"> World Wetness: </strong> Accumulates a property that affects the materials, making puddles grow and shrink realistically.</li> 
+            <li> <strong class="highlight"> Rain Simulation:</strong> Controls the amount of rain falling (RainAmount) and the speed at which surfaces get wet (Wet Multiplier).</li> 
+            <li> <strong class="highlight"> Customizable Shaders: </strong> Offers a variety of material shaders to suit different visual styles and performance targets:</li>    
+          </ul>
+          
+          <h2>Dyna Sky </h2>
+          <h1 class="nicer"></h1>
+          <p class="text-dec">            
+            DynaSky comes with toggle-able 2D projected clouds, Lit by the sun and moon with customize-able parameters, and grow-able by `cloudsaAmmount`, The sky-box is totally compatible with Unity's built in fog, has Sun rise and Sunset sky tinting, simulating Rayleigh's scattering , complete flawless Day and night cycle with customize-able ambiance colors,  moon card projection with lighting phase customization, and custom light coloring, Procedural stars with multiple color choices, or by a projected star-map tiling texture. Includes customize-able sun and moon trajectories from Horizon angle degrees passing trough a custom set Azimuth angle.
+            <img src="../assets/screenshots/Sun.png" alt="DynaWet_Picture" />
+            <img src="../assets/screenshots/NightSky.png" alt="DynaWet_Picture" />
+            <img src="../assets/screenshots/Moon_YT_Thumb_0000.png" alt="DynaWet_Picture" />
+            
+          </p>
+          
+          <h2>Dyna Wind </h2>
+          <h1 class="nicer"></h1>
+          <p class="text-dec">
+            Is the default dynamic wind system for DynaWet,  allowing all the effects (rain, clouds, and, vegetation) to receive the same wind signals of the current weather, grounding every location in the weather it's in, Dyna Wind, smoothly transitions different wind parameters of any weather. with a custom vegetation shader that uses Gerstner waves for wind volume appearance. Dyna wind is modular so you can choose to use it or not.
+          </p>
+          
+          <h2>Dyna Light </h2>
+          <h1 class="nicer"></h1>
+          <p class="text-dec">
+            Is Dyna Wet's high quality time system, and light controller, allowing the user to quickly choose any 24H time of day in a slider with  live editor feedback,  Using a GlobalSeconds as the driving factor for the current HH:MM:SS of the world. A time speed knob to scale the speed of time at the seconds level (1s*speed), and color controllers for the light 
+            <img src="../assets/screenshots/DynaLight_angle.GIF" alt="DynaWet_Picture" />
+            <img src="../assets/screenshots/DynaLightYaw.GIF" alt="DynaWet_Picture" />
+            <img src="../assets/screenshots/DynaLightRoll.GIF" alt="DynaWet_Picture" />            
+          </p>
+          
+          <h2>Dyna-Environment </h2>
+          <h1 class="nicer"></h1>
+          <p class="text-dec">
+            Is the main controller for all weather effects, transition logic, and shader updates. 
+            Dyna environment is fully compatible with APV's and handles scenario transitions,  using a reference time and a transition time. Handles particle systems and connections between all the necessary items for the environment to be controlled. it controls and handles all the assigned weather presets and the transitions between them It handles how rain falls, how puddles form in the surfaces, how fast they grow and shrink, it controls all the weather dynamics and light intensities and colors.
+            <img src="../assets/screenshots/DynaWet_Cycle_Natura.png" alt="DynaWet_Picture" />
+            <img src="../assets/screenshots/DynaWet_Natura_Night.png" alt="DynaWet_Picture" />
+          </p>
+          
+          <h2>WET Material Shaders </h2>
+          <h1 class="nicer"></h1>
+          <p class="text-dec">
+            Dyna-Wet comes with it's own set of material shaders that allow the users to get the right range of performance, quality, 
+            and style for their kind of game, and target platform, such materials allow the users to customize per object any of the WET textures 
+            used for puddle formations, ripples, drops, rain-streaks, and dry masking  with a wide set of settings to allow any object to be 
+            looking unique, with the same level of quality as the entire scene.            
+          </p>
+          <p class="text-dec">
+            All shaders support <strong class="glow-box-banner-b">Forward</strong>, <strong  class="glow-box-banner-b">Deferred</strong>,
+            <strong class="glow-box-banner-b">Forward+</strong> and <strong class="glow-box-banner-b">Deferred+</strong> rendering 
+          </p>
+          
+          <h3>Toon Wet</h3>
+          <p class="text-dec">
+            The Toon wet material offers a more stylised look, it Uses a Cell-Shading lighting process and a simplified BRDF with Half-Lambert 
+            Lighting method. with global lighting support using APV and no reflections It defines sharp, step-defined bounds between light and dark areas, from the main light and additional lights
+          </p>          
+          <p class="text-dec">
+            <strong class="highlight"> Why Use It?</strong> For a specific cartoon, stylized, or graphic art aesthetic, provides great toon visuals.       
+          </p>
+          <p class="text-dec">
+            <strong class="highlight"> Performance:</strong>  Offers the absolute fastest performance due to simplified lighting math, 
+            making it ideal for highly stylized performant scenes.
+          </p>
+          <p class="text-dec">
+            <img src="../assets/screenshots/DynaWet_Toon_000.mp4.png" alt="Dyna-Wet Refractive glass" />
+            <img src="../assets/screenshots/DynaWet_Toon.mp4.png" alt="Dyna-Wet Refractive glass" />
+          </p>
+          
+          <h3>Baked Wet</h3>
+          <p class="text-dec">
+            The baked wet material offers great quality for wet effects using only baked ligting solutions, insluding Adaptive Probe Volumesś and reflections. 
+            It is the best shader for baked environments that will greatly benefit of dynamic weather effects at a lighter performance cost, due to itś lighting constraints.
+          </p> 
+          <p class="text-dec">
+            <strong class="highlight">Why Use It?</strong> for optimizing performance on mobile or very low-end hardware where complex PBR is impossible.
+          </p>
+          <p>
+            <img src="../assets/screenshots/DynaWet_Baked_001.mp4.png" alt="Dyna-Wet Refractive glass" />
+          </p>
+          <h3>Simple Wet </h3>
+          <p class="text-dec">
+            The simple wet material uses Uses a simplified BRDF with Lambert lighting and Blinn-Phong specular reflection shading methods. 
+            It includes complete real-time shadowing support.it works for dynamic and bakd lighting including Adaptive Probe Volumes, 
+            and as well runs faster due to a lower lighting complexity.
+          </p>          
+          <p class="text-dec">
+            <strong class="highlight">Why Use It?</strong> Offers a great middle ground—good visual fidelity (reflections, shadows) without 
+            the heavy computational cost of full PBR.
+            <img src="../assets/screenshots/DynaWet_Simple_000.mp4.png" alt="Dyna-Wet Refractive glass" />
+          </p>
+
+          <h3>Lit Wet</h3>
+          <p class="text-dec">
+            It uses Unity’s standard <strong class="glow-box-banner-b">LIT lighting</strong>  shader. 
+            This is the recommended choice for most modern projects targeting PC and Console performance, 
+            offering a robust balance between visual quality and speed.
+            <img src="../assets/screenshots/DynaWet_LitTerrain_001.mp4.png" alt="Dyna-Wet Refractive glass" />
+          </p>
+            
+          <h3>PBR Wet</h3>
+          <p class="text-dec">
+            A full PBR-focused shader. It aims for the highest level of realism with superior normal sampling for specular capabilities. 
+            Essential for hero objects, cinematic cutscenes, or environments demanding photorealistic reflections, metallic properties, and complex light interaction.
+            Used when the target platform (PC/High-end Console) can handle the increased computational load.
+            <img src="../assets/screenshots/DynaWet_PBR_001.mp4.png" alt="Dyna-Wet Refractive glass" />
+          </p>
+
+          <h3>Glass Refrasctive Wet</h3>
+          <p class="text-dec">
+            The Glass Refractive Wet Shader simulates the bending of light as it passes through a transparent medium (like water or glass). 
+            This shader allows surfaces to dynamically distort the light and the environment visible through them, creating an unparalleled sense of depth, 
+            realism, and immersion in your dynamic world. 
+          </p>            
+          <p class="text-dec">
+            The shader calculates the distortion based on the wet material's surface normals, and the viewer's perspective. 
+            This creates dynamic warping of whatever is visible behind as you look through the object.
+            <img src="../assets/screenshots/DynaWet_Glass_Refractive_002.mp4.png" alt="Dyna-Wet Refractive glass" />
+          </p>
+          
+          <h2>Can be static</h2>
+          <h1 class="nicer"></h1>
+          <p class="text-dec">
+            Dyna wet is not only dynamic! It can be static too, I know we like to create static wonders,  just enable static in case you want just that perfect setting for your scene, what you set, is what you get!. 
+            <img src="../assets/screenshots/DynaWet_Location1.png" alt="DynaWet_Picture_Image" />
+          </p>
+          
+          <h2>DynaWet-Setup</h2>
+          <h1 class="nicer"></h1>
+          <div class="image-array">   
+            <p class="text-dec">
+              Is your friend, it saves clicks to your wasted mouse, One click to set it up in your scene and ready to Go!
+            </p>
+            <img src="../assets/screenshots/DynaWet_Setup.png" alt="DynaWet_Picture_Image" />
+          </div>
+
+          <p class="text-dec">
+            Dyna Wet is much  more than a dynamic sky-box.  Is a unified solution for environment and weather effects in video games.  Allowing the newcomers to play around with great visuals, and for the most experienced to chime in and do what they want, with their custom shaders by receiving the Shader Keywords (ShaderID's) that Dyna Wet Environment Controller sends. 
+          </p>          
+
+          <div class="video-wrapper">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/svN3xMSSOEQ?si=GzSrwiY0t0ntiAnl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>          </div> 
+      </div>
+    </section>
+    
+    
+    <section id="cta">  
+      <div class="hero-content">
+        <div class="project-box">
+          <div class="container">
+            <h1>Ready to Create Worlds That Breathe?</h1>
+            <a href="#hero" class="btnd">Watch Full Showcase Trailer</a>            
+            <p>Stop settling for static environments. Integrate DynaWet today and unleash the full potential of dynamic, atmospheric world design.</p>
+            <a href="https://assetstore.unity.com/packages/slug/359798" class="btnc">Download & Install Now</a> 
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  
+  <footer>
+    <div class="container" style="text-align: center; padding: 20px; font-size: 0.9rem; color: var(--color-secondary);">
+      <h1> </h1>
+        <nav class="bar">
+          <a href="https://youtube.com/@RayznGames" class="btn-yt" >YouTube</a> 
+          <a href="https://github.com/RayznGames" class="btn">GitHub</a>         
+          <a href="https://rayzngames.itch.io" class="btn-itch">Itch.io</a> 
+        </nav>     
+      &copy; 2026 DynaWet | Developed by RayznGames | Built for the Future of Gaming.
+    </div>
+    <p>© 2026 RayznGames — ❤️ 
+  
+  </footer>
+</body>
+</html>
