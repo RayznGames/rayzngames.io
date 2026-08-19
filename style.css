@@ -70,7 +70,7 @@ body {
 /* --- 🚀 1. Hero Section Styling (The Hook) --- */
 #hero {
     width: auto;
-    height: 90vh;
+    height: 90%;
     display: flex;
     align-items: center;
     justify-content: center;
